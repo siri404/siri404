@@ -7,9 +7,9 @@
 ### 🚀 Building now at Zyne AI
 
 - **[Hone](https://hone.sh)** — AI voice interview practice, 1,000+ members
-- **Zyne Caller** — MCP server that lets AI assistants phone businesses through voice agents
-- **Techreels** — one sentence in, a ready-to-post vertical video out
-- **Quizzo** — real-time multiplayer party quiz, also on Samsung TV
+- **[Zyne Caller](https://caller.zyne.tech)** — MCP server that lets AI assistants phone businesses through voice agents
+- **[Techreels](https://techreels.me)** — one sentence in, a ready-to-post vertical video out
+- **[Quizzo](https://quizzo.zyne.tech)** — real-time multiplayer care race, also on Samsung TV
 
 ### 🛠️ Previously
 
