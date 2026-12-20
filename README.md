@@ -2,7 +2,7 @@
 
 **Senior software engineer & founder of [Zyne AI](https://zyne.tech)** — London, UK.
 
-15+ years building web products at scale for Meta, Bumble, Delivery Hero and Lloyds Banking Group. These days I design and ship AI products with agentic engineering teams: agents plan, code and test against my designs, and I own the architecture, reviews and releases.
+20 years building web products at scale for Meta, Bumble, Delivery Hero and Lloyds Banking Group. These days I design and ship AI products with agentic engineering teams: agents plan, code and test against my designs, and I own the architecture, reviews and releases.
 
 ### 🚀 Building now at Zyne AI
 
